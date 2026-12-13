@@ -1,4 +1,9 @@
 <p align="center">
+  <img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E5%BD%93%E5%89%8D-2563EB?style=flat-square" alt="简体中文（当前）" />
+  <a href="https://github.com/liangshengsheng12333/liangshengsheng12333/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-Switch%20%E2%86%92-1E293B?style=flat-square" alt="Switch to English" /></a>
+</p>
+
+<p align="center">
   <img src="./assets/readme/hero.svg" width="100%" alt="Liang Sheng (凉笙) — Systems, Multimedia &amp; Deterministic AI Engineer, OakVideoEditorCommunity member (openKylin SIG 163), 10+2 Oak/Quercus PRs, 330.4x C++20/WASM speedup, 6 public Agent Skill repos" />
 </p>
 
@@ -23,7 +28,7 @@
 ### 🏆 核心项目与研发成果 (Featured Projects)
 
 <p align="center">
-  <img src="./assets/readme/engineering-map.svg" width="100%" alt="Engineering Footprint across four domains: Open-Source Multimedia (Oak &amp; Quercus Engine, 10 merged + 2 open PRs), High-Performance &amp; Desktop (Tianke Canteen 330.4x speedup, Ejia Club Manager v1.0.0 with 230 tests), Interactive Web &amp; Indie Game (STARBREAK, Jincai Ruhua, LingoCue), and Deterministic Agent Skills (6 public repos)" />
+  <img src="./assets/readme/engineering-map.svg" width="100%" alt="Engineering Footprint across four domains: Open-Source Multimedia (Oak &amp; Quercus Engine, 10 merged + 2 open PRs), High-Performance &amp; Desktop (Tianke Canteen 330.4x speedup, Ejia Club Manager v1.0.0 with 230 tests), Interactive Web &amp; Indie Game (STARBREAK Champion, Jincai Ruhua Runner-Up, LingoCue), and Deterministic Agent Skills (6 public repos)" />
 </p>
 
 #### 1. 🎬 系统级开源多媒体软件与引擎 ·《Oak Video Editor & Quercus Engine》(Oak Team · openKylin SIG 163)
@@ -62,7 +67,7 @@
 
 #### 4. 🎨 创意 Web 与数字非遗交互 ·《津彩入画》(Jincai Ruhua)
 > **技术栈**：`JavaScript (ES Modules)` · `HTML5 Canvas` · `Web Audio API` · `响应式现代 Web`  
-> **开源仓库（初赛基线）**：[liangshengsheng12333/jincai-ruhua](https://github.com/liangshengsheng12333/jincai-ruhua) · **赛事进展**：第十一届“AI梦工坊”网页设计大赛（赛道二）晋级决赛
+> **开源仓库（初赛基线）**：[liangshengsheng12333/jincai-ruhua](https://github.com/liangshengsheng12333/jincai-ruhua) · **赛事成绩**：第十一届“AI梦工坊”网页设计大赛（赛道二）**亚军**
 
 - **项目定位**：担任三人团队队长与核心前端交互研发，将首批国家级非物质文化遗产“天津杨柳青木版年画”进行数字化活化，围绕三幅经典题材完整复刻“勾描选稿、刻版套印、人工彩绘、落款钤印”四大传统手工工序。
 - **图形与掩码渲染管线**：基于原生 **JavaScript (ES Modules)** 与 **HTML5 Canvas** 自研多图层渲染引擎，实现双轴归一化容差套印、`TypedArray` 包围盒扫描与 Base64 位图掩码彩绘，兼顾实时交互精度与像素级绘制性能。
@@ -72,9 +77,9 @@
 
 #### 5. 🎮 原创独立游戏研发 ·《碎星：绝响》(STARBREAK: The Final Resonance)
 > **技术栈**：`TypeScript` · `PixiJS 7` · `Tauri 2` · `分层有限状态机 (HFSM)` · `蒙特卡洛数值仿真`  
-> **研发模式**：项目主创与核心架构 · **赛事进展**：首届 OPC 创新应用挑战赛参赛作品（RC5） / “幻启星途”赛事晋级决赛（已完成决赛版 FINAL06 Windows x64 同源构建与决赛包交付，私有仓库研发）
+> **研发模式**：项目主创与核心架构 · **赛事成绩**：首届 OPC 创新应用挑战赛参赛作品（RC5） / “幻启星途”赛事**冠军**（已完成决赛版 FINAL06 Windows x64 同源构建与决赛包交付，私有仓库研发）
 
-- **项目定位与跨端架构**：原创科幻题材 2D 动作 Roguelike 独立游戏；基于 **TypeScript / PixiJS 7 / Tauri 2** 负责核心架构、战斗渲染管线、主 PRD 编制及 Windows / macOS 跨端交付，携第一章「残云墟」参与双赛历练，在“幻启星途”晋级决赛并完成 FINAL06 桌面同源构建、实机展示影片与决赛提交包验收。
+- **项目定位与跨端架构**：原创科幻题材 2D 动作 Roguelike 独立游戏；基于 **TypeScript / PixiJS 7 / Tauri 2** 负责核心架构、战斗渲染管线、主 PRD 编制及 Windows / macOS 跨端交付，携第一章「残云墟」参与双赛历练，在“幻启星途”斩获**冠军**并完成 FINAL06 桌面同源构建、实机展示影片与决赛提交包验收。
 - **战斗与状态机架构**：设计严密的分层有限状态机（HFSM）驱动角色动作、受击定格（Hitstop）、霸体判定与帧同步输入缓存，打磨高响应的动作手感与反馈节奏。
 - **万局级数值仿真校验**：搭建自动化蒙特卡洛数值平衡仿真工具与校验脚本，针对角色成长曲线、构筑期望与敌人 AI 行为进行万局级压力推演，确保战斗系统与数值闭环的长期可玩性。
 
@@ -127,12 +132,12 @@
 | 🍽️ **[tianke-canteen-planner](https://github.com/liangshengsheng12333/tianke-canteen-planner)** | C++20 / WASM | 客户端离线多约束膳食优化系统。20K 网格动态规划与剪枝优化，求解延迟由 23.46 秒降至 71 毫秒（提速 330.4 倍）。 |
 | 🎓 **[liangsheng-learning-open](https://github.com/liangshengsheng12333/liangsheng-learning-open)** | Agent Skill / DAG | 全学科自主学习与备考系统：Multi-Agent 知识图谱编排、双轨错题本、离线 KaTeX 课件与试卷留白打印模式、2048×1180 SVG 导图。 |
 | ✍️ **[humanities-writing](https://github.com/liangshengsheng12333/humanities-writing)** | Agent Skill / Python | 学术论证与文本规范 AI 技能套件。配备 27 项自动化集成测试、离线保守审校脚本及知网/OpenAlex 学术文献多源检索。 |
-| 🎨 **[jincai-ruhua](https://github.com/liangshengsheng12333/jincai-ruhua)** | HTML5 Canvas | 天津杨柳青木版年画数字化交互工坊（公开仓为初赛基线；决赛三画版 `TRIO-FINAL-RC03` 已通过本机 166 项构建校验、46/46 引擎测试与 24/24 浏览器回归）。 |
+| 🎨 **[jincai-ruhua](https://github.com/liangshengsheng12333/jincai-ruhua)** | HTML5 Canvas | 天津杨柳青木版年画数字化交互工坊（第十一届“AI梦工坊”赛道二**亚军**；公开仓为初赛基线，决赛三画版 `TRIO-FINAL-RC03` 已通过本机 166 项构建校验、46/46 引擎测试与 24/24 浏览器回归）。 |
 | 🎭 **[liangsheng-theater](https://github.com/liangshengsheng12333/liangsheng-theater) & [workflow](https://github.com/liangshengsheng12333/liangsheng-workflow-friend)** | AI 工作流规范 | 面向软件研发的多智能体协作框架。实现需求确认、任务拆解与上下文管理的确定性流转。 |
 | 🎯 **[career-planning-contest](https://github.com/liangshengsheng12333/career-planning-contest)** | Python 数据分析 | 大学生职业规划大赛辅助材料量化分析与评估工具脚本。 |
 | 🧠 **[obsidian-codex-starter](https://github.com/liangshengsheng12333/obsidian-codex-knowledge-base-starter)** | PKM 知识架构 | 借鉴 Andrej Karpathy 个人知识库理念构建的极简模板，面向高密度技术积累与本地 AI 协同。 |
 | 🎙️ **LingoCue** *(比赛作品)* | 智能交互 Android/AR | 华北五省计算机应用大赛参赛作品，基于 sherpa-onnx 与 3D-Speaker 声纹辨识的智能交流辅助系统。 |
-| 🌌 **STARBREAK: The Final Resonance** *(晋级决赛 · 私有仓库)* | 独立游戏 TS/PixiJS/Tauri | 原创 2D 动作 Roguelike 独立游戏（TypeScript / PixiJS 7 / Tauri 2），结合万局级蒙特卡洛数值仿真，完成“幻启星途”决赛版 FINAL06 Windows x64 构建交付。 |
+| 🌌 **STARBREAK: The Final Resonance** *(幻启星途冠军 · 私有仓库)* | 独立游戏 TS/PixiJS/Tauri | 原创 2D 动作 Roguelike 独立游戏（TypeScript / PixiJS 7 / Tauri 2），结合万局级蒙特卡洛数值仿真，获“幻启星途”**冠军**并完成 FINAL06 Windows x64 构建交付。 |
 | 🏛️ **Ejia Club Manager** *(v1.0.0 交付 · 私有仓库)* | Java 17 / Swing / FlatLaf | 本地优先高校社团桌面管理系统（零 Web/ORM 框架），覆盖 Kiosk 报名、SHA-256 审图、财务台账与双档安全快照，含 230 项自动化测试与免 JRE 便携 `.exe` 打包（v2.0 重构推进中）。 |
 
 ---
@@ -146,33 +151,6 @@
 - **Organization**: [OakVideoEditorCommunity](https://github.com/OakVideoEditorCommunity)
 - **Email**: [liangshengsheng06@gmail.com](mailto:liangshengsheng06@gmail.com)
 - **Institution**: Tianjin University of Science and Technology (TUST)
-
----
-
-# 🌍 English Overview
-
-<details open>
-<summary><b>Read in English</b></summary>
-
-<br/>
-
-**Liang Sheng (凉笙)** is a software engineer and software engineering student at Tianjin University of Science and Technology (TUST), China. His engineering work spans open-source multimedia systems (Rust / C ABI), high-performance algorithms (C++20 / WebAssembly), local-first desktop engineering (Java 17 / Swing / FlatLaf), cross-platform indie game architecture, interactive Web graphics, and deterministic AI Agent workflows.
-
-He is an active member of **[OakVideoEditorCommunity](https://github.com/OakVideoEditorCommunity)** (openKylin SIG 163), has led engineering and creative builds across the **North China Five Provinces Computer Application & Design Competition** (Mobile Internet Innovation Track), the **11th AI Dream Workshop Web Design Contest** (Finalist), the **OPC Innovation Challenge**, and the **Huanqi Xingtu Contest** (Finalist), and also open-sourced quantitative evaluation scripts for the **National College Career Planning Competition**.
-
-- **Open-Source Multimedia Systems (`Oak Video Editor` & `Quercus Engine`)**: Active member of **[OakVideoEditorCommunity](https://github.com/OakVideoEditorCommunity)** with **10 merged upstream PRs** (**6** in **[oak](https://github.com/OakVideoEditorCommunity/oak)** and **4** in **[quercus-engine](https://github.com/OakVideoEditorCommunity/quercus-engine)**), **2 open PRs** in the new **[oak-editor](https://github.com/OakVideoEditorCommunity/oak-editor)** repo, 6 community PR reviews (OpenFX ABI / CUDA / AI tools), and 10 cross-repo audio roadmap issues (engine P0–P2 & UI/AI integration).
-  - *Merged highlights*: Non-finite `NaN`/`±Inf` scope math defense (**[oak#89](https://github.com/OakVideoEditorCommunity/oak/pull/89)**), `u128` overflow-safe 2D X-column waveform envelopes (**[oak#93](https://github.com/OakVideoEditorCommunity/oak/pull/93)**, 25 unit tests passing across both), `Arc`-shared zero-copy scope sampling (**[oak#95](https://github.com/OakVideoEditorCommunity/oak/pull/95)**), cross-repo CRF/CQP export rate control (**[quercus#26](https://github.com/OakVideoEditorCommunity/quercus-engine/pull/26)** / **[oak#96](https://github.com/OakVideoEditorCommunity/oak/pull/96)**), OpenFX ordinary parameter keyframes & time evaluation (**[quercus#28](https://github.com/OakVideoEditorCommunity/quercus-engine/pull/28)** / **[oak#98](https://github.com/OakVideoEditorCommunity/oak/pull/98)**), audio track solo/mute mixing (**[quercus#52](https://github.com/OakVideoEditorCommunity/quercus-engine/pull/52)**), E2E audio regression testing & resampling/export fixes (**[quercus#53](https://github.com/OakVideoEditorCommunity/quercus-engine/pull/53)**), and audio meter dB scale/peak readouts (**[oak#102](https://github.com/OakVideoEditorCommunity/oak/pull/102)**).
-  - *Active PRs & tooling*: Timeline track solo wiring (**[oak-editor#3](https://github.com/OakVideoEditorCommunity/oak-editor/pull/3)**) and master-bus effect chain controls (**[oak-editor#4](https://github.com/OakVideoEditorCommunity/oak-editor/pull/4)**); authored **[oak-pr-review](https://github.com/liangshengsheng12333/oak-pr-review)** and maintains early patch notes in **[oak-contributions](https://github.com/liangshengsheng12333/oak-contributions)**.
-- **Systems & Performance Engineering**: Architected **[Tianke Canteen Planner](https://github.com/liangshengsheng12333/tianke-canteen-planner)**, a client-side multi-constraint meal solver implemented in **C++20** and compiled to **WebAssembly** for WeChat MiniProgram. Re-engineered the dynamic programming algorithm using 20K grid-bucketized states and branch-and-bound pruning, reducing solve latency from **23.46s to 71ms (330.4x speedup)**, backed by core algorithm unit tests and multi-state solver regression checks.
-- **On-Device Speech & Smart Interfaces**: Co-developed and coordinated **LingoCue** (TTQ Team) for the North China Computer Competition, an intelligent communication assistance system featuring on-device streaming ASR (**sherpa-onnx**), acoustic speaker verification (**3D-Speaker**), asynchronous LLM correction, semantic intention anchoring, and lightweight AR/smart glasses interface design.
-- **Creative Web & Interactive UX**: Team lead and core frontend developer of **[Jincai Ruhua](https://github.com/liangshengsheng12333/jincai-ruhua)** (Finalist in the 11th AI Dream Workshop Web Design Contest; public repo hosts the preliminary baseline), building a native **JavaScript (ES Modules) + HTML5 Canvas + Web Audio** rendering pipeline for Yangliuqing woodblock printmaking with dual-axis tolerance registration, `TypedArray` bounding-box scanning, Base64 bitmap-mask coloring, and `1600×2000` offline artwork export. Its local finalist trio build (`TRIO-FINAL-RC03`) passed **166 build checks, 46/46 engine tests, and 24/24 browser regressions**.
-- **Indie Game Development**: Lead creator and core architect of ***STARBREAK: The Final Resonance***, a cross-platform 2D action Roguelike built with **TypeScript, PixiJS 7, and Tauri 2** (Windows/macOS). Delivered Chapter 1 (**RC5** for the OPC Innovation Challenge; **FINAL06** Windows x64 build and final submission package as a **Huanqi Xingtu Finalist**) with hierarchical finite state machines (HFSM) and 10,000-run Monte Carlo numerical balance simulations (private repository).
-- **Local-First Desktop Engineering**: Built **Ejia Club Manager** (private repository, **v1.0.0** delivered; v2.0 UI refresh in progress), a zero-server campus organization workbench in **Java 17 LTS + Swing + FlatLaf 3.5.4** (zero Web/ORM frameworks) delivered across 11 vertical slices with Kiosk signup mode, SHA-256 immutable attachment review, `BigDecimal` financial ledgers, dual-tier ZIP snapshots, **230 automated tests**, GitHub Actions CI, and JRE-bundled portable Windows `.exe` packaging via `jpackage`.
-- **Deterministic AI & Agent Toolchains**: Open-sourced **[oak-pr-review](https://github.com/liangshengsheng12333/oak-pr-review)** (read-only context/CLA/submodule collector, two-axis code review, and local pre-push CI gate for Oak & Quercus), **[contract-review-skill](https://github.com/liangshengsheng12333/contract-review-skill)** (lean progressive `SKILL.md`, 30 templates, 6-dimension red/yellow/green Playbook guardrails, real-time statutory verification, clause validation gate, and native Word OOXML `<w:del>`/`<w:ins>` Track Changes & risk-grouped comments; 4/4 self-tests passing), **[liangsheng-learning-open](https://github.com/liangshengsheng12333/liangsheng-learning-open)** (Multi-Agent DAG learning system with dual-track error notebooks, offline KaTeX web exports with blank-exam print mode, and `2048×1180` SVG mind maps), **[humanities-writing](https://github.com/liangshengsheng12333/humanities-writing)** (27 automated integration tests, offline conservative review scripts, and CNKI/OpenAlex citation lookup), **[Liangsheng Opera House](https://github.com/liangshengsheng12333/liangsheng-theater)**, and **[Liangsheng Workflow](https://github.com/liangshengsheng12333/liangsheng-workflow-friend)**.
-
-Always open to technical discussions and collaboration across systems optimization, open-source multimedia, desktop/game engineering, and deterministic developer tooling.
-
-</details>
 
 ---
 
